@@ -1,9 +1,6 @@
 <h1 align="center">
   Pacman Game Project - Introduction
 </h1>
-<h3 align="center">
-  Object Oriented Programming Course
-</h3>
 <h5 align="center">
   Eli Haimov (308019306), Elad Cohen (307993030), Yosef Golubchik (209195353)
 </h5>
