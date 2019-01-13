@@ -28,4 +28,5 @@ Before this we tried a different approach, also using A* algorithm - we represen
   <img width="692" height="633" src="http://www.dwarfcorp.com/mklingen/MotionPlanning/astar1.png">
 </p>
 
+Images from: https://www.gamasutra.com/blogs/MattKlingensmith/20130907/199787/Overview_of_Motion_Planning.php?print=1
 </p>
